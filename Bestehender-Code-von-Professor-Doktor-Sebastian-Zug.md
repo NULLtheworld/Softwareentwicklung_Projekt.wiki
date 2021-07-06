@@ -1,5 +1,4 @@
-```c 
-    using System;
+`    using System;
     using WikiDotNet;
 
     namespace WikipediaParser
@@ -23,5 +22,4 @@
                }
             }
         }
-    }
-```
+    }`

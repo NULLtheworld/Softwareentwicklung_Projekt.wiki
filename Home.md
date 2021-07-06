@@ -12,4 +12,4 @@ Dafür haben wir geplant mit C# ein Tool zu schreiben welches eine Eingabe (beli
 Sinn dieses Projektes soll sein, dass wir ein voll funktionstüchtiges Tool zu durchsuchen von Wikipedia haben. Dabei sollen nach einer Sucheingabe die entsprechenden Suchergebnisse im Programm angezeigt werden. Hinzu sollen die ersten paar Zeilen und das Erscheinungsdatum des Artikels angezeigt werden. Eine zusätzliche Funktion könnte sein, dass man die Artikel anhand des Erscheinungsdatums sortieren kann. 
 
 ### 1.5 Bestehender Code
-Um uns die Arbeit etwas zu erleichtern werden Wir ein Bespielcode von Professor Doktor Sebastian Zug verwenden welches hier gefunden werden kann.
+Um uns die Arbeit etwas zu erleichtern werden Wir ein Bespielcode von Professor Doktor Sebastian Zug verwenden welches [hier](https://github.com/NULLtheworld/Softwareentwicklung_Projekt/wiki/Bestehender-Code-von-Professor-Doktor-Sebastian-Zug) gefunden werden kann.

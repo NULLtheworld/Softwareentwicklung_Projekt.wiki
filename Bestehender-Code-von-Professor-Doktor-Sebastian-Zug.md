@@ -1,4 +1,4 @@
-`c
+```c
     using System;
     using WikiDotNet;
 
@@ -23,4 +23,5 @@
                }
             }
         }
-    }`
+    }
+```

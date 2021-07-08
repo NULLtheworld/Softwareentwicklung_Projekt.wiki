@@ -16,3 +16,5 @@ Sinn dieses Projektes soll sein, dass wir ein voll funktionstüchtiges Tool zu d
 
 ### 1.6 Bestehender Code
 Um uns die Arbeit etwas zu erleichtern werden Wir ein Bespielcode von Professor Doktor Sebastian Zug verwenden welches [hier](https://github.com/NULLtheworld/Softwareentwicklung_Projekt/wiki/Bestehender-Code-von-Professor-Doktor-Sebastian-Zug) gefunden werden kann.
+
+### 1.7 UML Diagramm

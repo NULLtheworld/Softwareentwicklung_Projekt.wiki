@@ -9,7 +9,7 @@ Wir möchten eine Textanalyse für Wikipedia implementieren. Ziel ist es ein Too
 Dafür haben wir geplant mit C# ein Tool zu schreiben welches eine Eingabe (beliebiges Schlüsselwort für Wikipedia) als string ermöglicht und danach die große Enzyklopädie durchsucht. Die Ergebnisse sollen mit Hilfe einer neuen Browserseite ausgegeben werden. Hierbei werden in Tabellenform der Seitenname, der Hyperlink und der Satz in dem der Suchbegriff vorkommt ausgegeben. Eine zusätzliche Funktion könnte sein das man die Ergebnisse sortieren kann.
 
 ### 1.6 Bestehender Code
-Um uns die Arbeit etwas zu erleichtern werden Wir ein Bespielcode von Professor Doktor Sebastian Zug verwenden welches [hier](https://github.com/NULLtheworld/Softwareentwicklung_Projekt/wiki/Bestehender-Code-von-Professor-Doktor-Sebastian-Zug) gefunden werden kann.
+Um uns die Arbeit etwas zu erleichtern werden Wir ein Bespielcode von Professor Doktor Sebastian Zug verwenden welches [hier](https://github.com/NULLtheworld/Softwareentwicklung_Projekt/wiki/Bestehender-Code-von-Professor-Doktor-Sebastian-Zug) gefunden werden kann. Ebenfalls nutzt dieser Code die Wiki.net Bibliothek, die man [hier](https://github.com/Voltstro-Studios/Wiki.Net) finden kann.
 
 ### 1.7 UML Diagramm
 ![](https://github.com/NULLtheworld/Softwareentwicklung_Projekt/blob/main/Gruppenarbeit%20Softwarentwicklung.png?raw=true)

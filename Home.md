@@ -6,7 +6,7 @@ Dies ist die alternative Prüfungsleistung von Georg Nicholas Bachmann (65671) u
 Wir möchten eine Textanalyse für Wikipedia implementieren. Ziel ist es ein Tool zu realisieren, welches Wikipedia nach Schlüsselworten durchsuchen und die Ergebnisse auswerten kann.
 
 ### 1.3 der erste Plan
-Dafür haben wir geplant mit C# ein Tool zu schreiben welches eine Eingabe (beliebiges Schlüsselwort für Wikipedia) als string ermöglicht und danach die große Enzyklopädie durchsucht. Die Ergebnisse sollen mit Hilfe einer neuen Browserseite ausgegeben werden. Hierbei werden in Tabellenform der Seitenname, der Hyperlink und der Satz in dem der Suchbegriff vorkommt ausgegeben. Eine zusätzliche Funktion könnte sein das man die Ergebnisse sortieren kann.
+Dafür haben wir geplant mit C# ein Tool zu schreiben welches eine Eingabe (beliebiges Schlüsselwort für Wikipedia) als string ermöglicht und danach die große Enzyklopädie durchsucht. Die Ergebnisse sollen mit Hilfe eines neuen Fensters ausgegeben werden. Hierbei werden in Tabellenform der Seitenname, die URL, der letzte Bearbeitungsdatum, die Wortanzahl, die Größe in Byte und der Satz in dem der Suchbegriff vorkommt ausgegeben. Eine zusätzliche Funktion könnte sein das man die Ergebnisse sortieren kann.
 
 ### 1.6 Bestehender Code
 Um uns die Arbeit etwas zu erleichtern werden Wir ein Bespielcode von Professor Doktor Sebastian Zug verwenden welches [hier](https://github.com/NULLtheworld/Softwareentwicklung_Projekt/wiki/Bestehender-Code-von-Professor-Doktor-Sebastian-Zug) gefunden werden kann. Ebenfalls nutzt dieser Code die Wiki.Net-Bibliothek, die man [hier](https://github.com/Voltstro-Studios/Wiki.Net) finden kann.

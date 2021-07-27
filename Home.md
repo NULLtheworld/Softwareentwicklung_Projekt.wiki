@@ -12,7 +12,7 @@ Dafür haben wir geplant mit C# ein Tool zu schreiben welches eine Eingabe (beli
 Um uns die Arbeit etwas zu erleichtern werden Wir ein Bespielcode von Professor Doktor Sebastian Zug verwenden welches [hier](https://github.com/NULLtheworld/Softwareentwicklung_Projekt/wiki/Bestehender-Code-von-Professor-Doktor-Sebastian-Zug) gefunden werden kann. Ebenfalls nutzt dieser Code die Wiki.Net-Bibliothek, die man [hier](https://github.com/Voltstro-Studios/Wiki.Net) finden kann.
 
 ### 1.7 UML Diagramm
-![](https://github.com/NULLtheworld/Softwareentwicklung_Projekt/blob/main/Gruppenarbeit%20Softwarentwicklung.png?raw=true)
+![](https://github.com/NULLtheworld/Softwareentwicklung_Projekt/blob/59781ac144251e47c35953f503c5cd41b8a7af46/WikisearchUML.png)
 
 ### 1.8 UML Source Code
 

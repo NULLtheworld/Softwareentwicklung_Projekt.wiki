@@ -18,62 +18,43 @@ Um uns die Arbeit etwas zu erleichtern werden Wir ein Bespielcode von Professor 
 
 ```UML
 @startuml
-
-class Program
-{
-}
-
-Program -- Sucher
-Ergebnis -- Analyse
-Analyse -- Ausgabe
-Sucher *-- Analyse
-Suchanfrage *-- Ergebnis
-Ausgabe *-- Suchanfrage
-
 class Suchanfrage
 {
-    +Suchbegriff: string << get, set>>
-    +Ergebnisse: Array <Ergebnis> << get, set >>
+    +AnfrageID: uint << get , set >>
+    +Ergebnisanz: byte << get , set >>
+    +Seite: ushort << get , set >>
+    +Sprache: string << get , set >>
+}
+
+class WikiSearchSettings
+{
+    +RequestId: int << get , set >>
+    +ResultLimit: int << get , set >>
+    +ResultOffset: int << get , set >>
+    +Language: string << get , set >>
+}
+
+class WikiSearchResponse 
+{
+    +searchString: string << get , set >>
+    +searchSettings: WikiSearchSettings << get , set >>
+}
+
+class Suchausgabe
+{
+    +Titel: string << get >>
+    +Wortanzahl: uint << get >>
+    +Groesse: uint << get >>
+    +Vorschau: string << get >>
+    +URL: string << get >>
+    +Auto: string << get >>
+    +Änderungsdatum: DateTime << get >>
     
-    
 }
 
-class Analyse
-{
-    +analysieren(WikiSearchrespanose: array): array <Ergebnis>
-    +Erbegnislimit(Ergebnis: array << get, set>>)
-    +getSearchResults(Ergbnisse: array)
-    +markImportend(Ausgabe: string)
-    +setAusgabe(Ausgabe: string)
-}
-
-
-
-class Ausgabe
-{
-    +Ausgabe: string << get , set >>
-    
-    +sortieren(Ausgabe: string <<set>>)
-    +getAusgabe(Ausgabe:string)
-    +openNewBrowserTab(Ausgabe:string)
-    +writeNewAusgabe(Ausgabe: string)
-}
-
-class Ergebnis
-{
-    Titel: string << get >>
-    URL: string << get >>
-    Auto: string << get >>
-    Erscheinungsdatum: DateTime << get >>
-    Änderungsdatum: DateTime << get >>
-    Zusatzinformationen: string << get >>
-}
-
-class Sucher
-{
-
-    +searchThroughWiki(Suchanfrage: string): arry <Suchanfrage>
-}
+Suchanfrage -- WikiSearchSettings
+WikiSearchSettings -- WikiSearchResponse
+WikiSearchResponse -- Suchausgabe
 
 @enduml
 
